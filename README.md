@@ -1,5 +1,7 @@
 # STEP-kNN
 
+[![DOI](https://zenodo.org/badge/1204589752.svg)](https://doi.org/10.5281/zenodo.19466366)
+
 This repository contains the source code for the paper:
 
 > **A General-Purpose K-Nearest Neighbor Method with an Efficient Pruning Strategy for GPUs**  
